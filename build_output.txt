@@ -1,0 +1,67 @@
+﻿
+> my-v0-project@0.1.0 build
+> next build
+
+  Ôû▓ Next.js 14.2.16
+  - Environments: .env
+
+   Creating an optimized production build ...
+node.exe : Failed to 
+compile.
+En línea: 1 Carácter: 
+1
++ & "C:\Program Files\
+nodejs/node.exe" "C:\U
+sers\PC\AppData\Roamin
+g\npm ...
++ ~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: (Failed to    
+ compile.:String)     
+[], RemoteExcepti    
+on
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+
+./components/layout/Cl
+ientLayout.tsx
+Module not found: 
+Can't resolve '@/compo
+nents/PageTransition'
+
+https://nextjs.org/doc
+s/messages/module-not-
+found
+
+./components/layout/Cl
+ientLayout.tsx
+Module not found: 
+Can't resolve '@/compo
+nents/BackgroundAnimat
+ion'
+
+https://nextjs.org/doc
+s/messages/module-not-
+found
+
+./app/gradients/page.t
+sx
+Module not found: 
+Can't resolve '@/compo
+nents/GradientShowcase
+'
+
+https://nextjs.org/doc
+s/messages/module-not-
+found
+
+
+> Build failed 
+because of webpack 
+errors

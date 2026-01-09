@@ -1,0 +1,1 @@
+{'area': 'vocacional', 'error': 'falla_agente', 'nivel': 0, 'razonamiento': 'error_interno', 'errores': [], 'confianza': 'Baja', 'fatiga': 'Alta', 'potencial': 'Desconocido', 'observaciones': 'El agente no pudo procesar los datos.'}

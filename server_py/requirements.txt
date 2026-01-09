@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+openai
+edge-tts
+python-dotenv
+websockets
+python-multipart
+tiktoken
+google-genai
+sqlalchemy
